@@ -7,5 +7,7 @@ use Livewire\Volt\Volt;
 Route::get('/', function () {
     return view('welcome');
 });
+//一覧ページ
+Volt::route('/memos','memos.index')->name('memos.index');
 
 Volt::route('/memos/{memo}', 'memos.show')->name('memos.show');
