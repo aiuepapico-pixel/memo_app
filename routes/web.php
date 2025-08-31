@@ -10,4 +10,10 @@ Route::get('/', function () {
 //一覧ページ
 Volt::route('/memos','memos.index')->name('memos.index');
 
+Volt::route('/memos/create','memos.create')->name('memos.create');
+
 Volt::route('/memos/{memo}', 'memos.show')->name('memos.show');
+
+
+
+
