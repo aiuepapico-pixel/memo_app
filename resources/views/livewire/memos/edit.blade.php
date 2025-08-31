@@ -31,7 +31,7 @@ $update = function () {
         <p>
             <label for="title">タイトル</label>
             @error('title')
-                <span class="error">{{ $message }}</span>
+                <span class="error">({{ $message }})</span>
             @enderror
             <br>
             <input type="text" wire:model="title" id="title">
@@ -39,7 +39,7 @@ $update = function () {
         <p>
             <label for="body">本文</label>
             @error('title')
-                <span class="error">{{ $message }}</span>
+                <span class="error">({{ $message }})</span>
             @enderror
             <br>
             <textarea wire:model="body" id="body" id="body"></textarea>
