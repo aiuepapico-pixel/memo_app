@@ -3,7 +3,7 @@
 use function Livewire\Volt\{state, rules};
 use App\Models\Memo;
 
-state(['title', 'body']);
+state(['title', 'body','priority'=> 1]);
 
 rules([
     'title' => 'required|string|max:50',
@@ -16,6 +16,7 @@ $store = function () {
     Memo::create([
         'title' => $this->title,
         'body' => $this->body,
+        'priority' => $this->priority,
     ]);
     // 一覧ページにリダイレクト
     return redirect()->route('memos.index');
@@ -42,6 +43,13 @@ $store = function () {
             @enderror
             <br>
             <textarea wire:model="body" id="body" id="body"></textarea>
+
+            <select name="priority">
+                <option priority="1">低</option>
+                <option priority="2">中</option>
+                <option priority="3">高</option>
+            </select>
+
         </p>
         <button type="submit">登録</button>
     </form>

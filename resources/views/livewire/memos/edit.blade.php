@@ -42,7 +42,7 @@ $update = function () {
                 <span class="error">({{ $message }})</span>
             @enderror
             <br>
-            <textarea wire:model="body" id="body" id="body"></textarea>
+            <textarea wire:model="body" id="body"></textarea>
         </p>
         <button type="submit">更新</button>
     </form>
